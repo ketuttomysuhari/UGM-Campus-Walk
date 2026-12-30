@@ -1,0 +1,32 @@
+body{font-family:Arial,sans-serif;background:#132935}
+#hud{padding:clamp(14px,2.25vw,36px);background:linear-gradient(#0b243343,transparent 19%,transparent 74%,#06172553)}
+.brand,.tools,.help,.map{box-shadow:0 4px 24px #10232d24;background:#10242edb;backdrop-filter:blur(15px);border:1px solid #ffffff35}
+.brand{display:flex;align-items:center;gap:13px;border-radius:16px;padding:13px 19px 13px 14px}
+.brand small{color:#a7edc7;letter-spacing:1.9px;font-size:11px}
+.brand h1{font-size:21px;margin:4px 0 0;letter-spacing:-.6px}
+.pin{display:grid;place-items:center;background:#b3f1cb;color:#10362d;border-radius:12px;width:42px;height:42px}
+.tools{padding:5px;gap:3px;border-radius:16px;max-width:none}
+.tools button{background:none;border:none;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:11px;padding:10px;min-width:42px;font-size:14px;backdrop-filter:none}
+.tools button:hover,.tools button:focus-visible,.tools button.active{background:#e1fff024;color:white}
+#light{background:#c4f2d6;color:#142d26;padding:10px 16px}
+.map{border-radius:50%;padding:5px;width:164px;position:relative;overflow:visible}
+.map canvas{border-radius:50%;width:152px;height:152px}
+.maphead{position:absolute;left:50%;top:6px;transform:translateX(-50%);font-weight:700;font-size:12px;color:white;text-shadow:0 1px 4px black}
+.map a{position:absolute;white-space:nowrap;top:100%;left:50%;transform:translateX(-50%);font-size:11px!important;color:white!important;text-shadow:0 1px 4px black}
+#position{font-size:14px;line-height:1.6}.help{display:flex;gap:18px;align-items:center;font-size:14px;padding:12px 17px;line-height:1.5;border-radius:14px}
+.keys{padding:4px 6px;border-radius:6px;background:#ffffff13;font-weight:600;font-size:13px}
+.menu{top:90px;max-height:calc(100% - 108px);overflow:auto;font-size:14px;width:min(340px,96vw);z-index:5;background:#0e222ef5;right:2vw;padding:19px}.menu p{font-size:13px}.menu input{accent-color:#94eebb}.menu .btn{background:#34515f}
+.toast{bottom:100px}.dpad button{font-size:19px}
+@media(pointer:coarse),(max-width:780px){.help{display:none}.brand{padding:9px;gap:7px}.brand h1{font-size:15px}.brand small{font-size:9px;letter-spacing:1px}.pin{display:none}.map{width:112px}.map canvas{height:100px;width:100px}.tools button,#light{padding:6px;min-width:32px;min-height:33px;font-size:12px}.tools{gap:1px;padding:3px}.tools svg{width:17px}.mobile-controls{display:flex}.map a{font-size:9px!important}.bottom{margin-bottom:10px}.menu{top:78px}.dpad button{touch-action:none}}
+@media(max-width:520px){.tools{flex-direction:column}.menu{top:66px;right:61px;width:calc(100vw - 72px);max-height:calc(100% - 80px)}#light span{display:none}.map{margin-bottom:5px}}
+dialog{font:15px Arial;color:#182e38;border:0;border-radius:20px;padding:18px;width:min(460px,94vw);max-height:94dvh}dialog::backdrop{background:#061a28aa}dialog header,dialog section{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}dialog canvas{display:block;margin:12px auto;width:auto;max-width:100%;max-height:53dvh;border-radius:9px}dialog button{border:0;border-radius:9px;padding:10px;background:#173d3e;color:white}#dismiss{font-size:22px;padding:3px 10px}#jump{margin-top:12px;width:100%}dialog small{line-height:1.4}dialog p{margin:10px 0}#openPlan{font-weight:600}#nameplate{font-size:14px;color:#e8f3f4;margin-top:5px}#street{color:#c2f0d4}@media(max-width:520px){#street{width:46px;white-space:normal}.tools{max-width:56px}#nameplate{font-size:12px}.brand h1{font-size:14px}}#hello,#talk{position:fixed;z-index:20;bottom:12%;left:50%;transform:translateX(-50%);border-radius:19px;border:1px solid #ffffff45;box-shadow:0 8px 36px #00131d44;background:#112834f2;color:white;padding:16px 20px;backdrop-filter:blur(12px);font:15px/1.45 Arial,sans-serif}
+#hello{background:#bbf1d1;color:#11322b;cursor:pointer;font-weight:bold;padding:10px 20px;white-space:nowrap}
+#talk{width:min(420px,90vw);box-sizing:border-box}
+#talk strong{color:#bef7d4;font-size:18px}
+#talk p{margin:10px 0 14px}
+#talk>button{float:right;background:transparent;color:white;padding:0 5px;font-size:22px}
+#talk button{border:0;border-radius:12px;cursor:pointer}
+#talk div{display:flex;gap:6px;flex-wrap:wrap}
+#talk div button{background:#ffffff17;color:white;padding:9px;font-size:13px}
+#talk div button:last-child,#talk div button:hover{background:#bef7d4;color:#10342a}
+@media(max-width:700px){#talk,#hello{bottom:24%}}
